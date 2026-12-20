@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bookstore-config
+  labels:
+    app: bookstore
+data:
+  MONGO_HOST: "mongodb-service"
+  MONGO_PORT: "27017"
+  MONGO_DB: "BOOKSTORE"
+  MONGO_COLLECTION: "books"
+  MONGO_AUTH_SOURCE: "admin"
